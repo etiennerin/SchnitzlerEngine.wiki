@@ -1,5 +1,3 @@
-## Configuration
-
 In order to run SchnitzlerEngine you'll need two things
 * [node js](https://nodejs.org/en/)
 * Some knowledge of javascript

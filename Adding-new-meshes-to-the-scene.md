@@ -15,7 +15,7 @@ a 3d model (here named lowPolyTreeNr1) has two properties :
 
 the application currently only supports fbx files
 
-Let's say  we wish to add another 3d model named lowPolyModel we would have to add it the following way :
+Let's say  we wish to add another 3d model named lowPolyModel located at 5 -0.1 0 we would have to add it the following way :
 
 `let meshesToImport = {
 	"lowPolyTreeNr1" : 	{

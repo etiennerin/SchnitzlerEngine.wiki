@@ -39,4 +39,14 @@ but you can add other methods depending on your needs.
 
 Mostly I tried to avoid going through every system every frame by putting several if statement that would prevent the execute method from doing all the operation if it was not necessary.
 
+Every new assemblage,system,component needs to be added in the main.js file located in the JS folder
+
+Unit tests are also available in the folder JS\Tests\Spec
+
+Tests were writen in jasminejs if you don't have any knowledge with jasminejs don't worry it's not very hard to learn.
+
+In order to write a test for your code you have to create a new file in the Spec folder and add it to the test array in the mainTest.js file
+
+then you can run the specRunner.html to see if the spec works
+
 Keep in mind that all things listed here are only recommandations 

@@ -16,4 +16,4 @@ and
 
 ### npm start
 
-after which you should be able to see the application launching.
+after which you should be able to see the application launch.
